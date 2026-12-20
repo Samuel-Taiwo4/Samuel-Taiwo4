@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#research" title="Explore my research"><img src="assets/hero.gif" alt="Samuel Taiwo Grace — Industrial Mathematician, Data Scientist, Data Analyst and Researcher. First-Class Honours, FUTA; Women Techsters Fellow, Cum Laude." width="100%"></a>
+  <a href="#research" title="Explore my research"><img src="assets/hero-hd.webp" alt="Samuel Taiwo Grace — Industrial Mathematician, Data Scientist, Data Analyst and Researcher. First-Class Honours, FUTA; Women Techsters Fellow, Cum Laude." width="100%"></a>
 </p>
 
 <p align="center">
